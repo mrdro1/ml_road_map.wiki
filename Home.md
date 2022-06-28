@@ -1,7 +1,7 @@
 ## Python
 | Уровень  | Теория | Практика|
 | ------------- | ------------- | ------------- |
-| Начальный  |  | [checkio](https://py.checkio.org/) |
+| Начальный  | [csc 2018](https://www.youtube.com/watch?v=-py9GXvJk6A&list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku) | [checkio](https://py.checkio.org/) |
 
 
 ## Машинное обучение
