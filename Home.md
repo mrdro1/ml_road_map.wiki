@@ -2,7 +2,8 @@
 | Уровень  | Теория | Практика|
 | ------------- | ------------- | ------------- |
 | Начальный  | [csc 2018](https://www.youtube.com/watch?v=-py9GXvJk6A&list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku) | [checkio](https://py.checkio.org/) |
-
+| Средний  | |  |
+| Продвинутый  |  |  |
 
 ## Машинное обучение
 | Уровень  | Теория | Практика|
