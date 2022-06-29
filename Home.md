@@ -2,7 +2,8 @@
 | Уровень  | Теория | Практика|
 | ------------- | ------------- | ------------- |
 | Начальный  | [csc 2018](https://www.youtube.com/watch?v=-py9GXvJk6A&list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku) | [checkio](https://py.checkio.org/) |
-| Средний  | |  |
+| Средний  | [Effective python: 59 specific ways to write better code](https://sd.blackball.lv/library/effective_python_(2015).pdf) <br/>
+[Чистый Python. Тонкости программирования для профи](https://www.ozon.ru/product/chistyy-python-tonkosti-programmirovaniya-dlya-profi-146393762/?sh=w6lA2fuk-A) |  |
 | Продвинутый  |  |  |
 
 ## Машинное обучение
