@@ -5,6 +5,13 @@
 | Средний  | [Effective python: 59 specific ways to write better code](https://sd.blackball.lv/library/effective_python_(2015).pdf) <br/> [Чистый Python. Тонкости программирования для профи](https://www.ozon.ru/product/chistyy-python-tonkosti-programmirovaniya-dlya-profi-146393762/?sh=w6lA2fuk-A) |  |
 | Продвинутый  |  |  |
 
+## Математическая статистика
+| Уровень  | Теория | Практика|
+| ------------- | ------------- | ------------- |
+| Начальный | [Статистика и котики](http://info.levandovskiy.info/wp-content/uploads/2018/10/Statistika_i_kotiki.pdf) <br/> [Прикладная статистика. Основы моделирования и первичная обработка данных](https://www.livelib.ru/book/1001263053-prikladnaya-statistika-osnovy-modelirovaniya-i-pervichnaya-obrabotka-dannyh-sergej-ajvazyan) |  |
+| Средний |  |  |
+| Продвинутый |  |  |
+
 ## Машинное обучение
 | Уровень  | Теория | Практика|
 | ------------- | ------------- | ------------- |
