@@ -46,3 +46,26 @@
 | Начальный  |  |  |
 | Средний  | | [ysda asr](https://github.com/yandexdataschool/speech_course) |
 | Продвинутый  |  |  |
+
+---
+# Papers
+## NLP
+| Paper  | Implementation |
+| ------------- | ------------- |
+|1. [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf) | |
+
+## CV
+| Paper  | Implementation |
+| ------------- | ------------- |
+|1. [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) aka AlexNet| |
+
+## ML
+### Clustering
+| Paper  | Implementation |
+| ------------- | ------------- |
+|1. [A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise](https://www.aaai.org/Papers/KDD/1996/KDD96-037.pdf) aka DBSCAN | |
+
+### Visualization
+| Paper  | Implementation |
+| ------------- | ------------- |
+|1. [Stochastic Neighbor Embedding](https://www.cs.toronto.edu/~hinton/absps/sne.pdf) aka SNE => [Visualizing Data using t-SNE](https://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf) aka TSNE | |
